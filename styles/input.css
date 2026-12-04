@@ -36,18 +36,10 @@
   .site-header {
     @apply fixed inset-x-0 top-0 z-20
            /* responsive gutters */
-           pl-8 sm:pl-10 lg:pl-12
-           /* heights: short on mobile, a little taller on md, full on lg+ */
-           h-16 md:h-20 lg:h-[2in]  
-           /* mobile: logo left, hamburger right */
-           flex items-center justify-between
-           /* desktop: push header content down a bit */
-           md:items-start md:pt-8
-           /* default mobile: white bg, black text */
-           bg-white lg:bg-transparent text-black
-           /* desktop override: gradient bg, white text */
-           lg:bg-gradient-to-b lg:from-black/75 lg:to-transparent lg:text-white
-           font-sans font-medium;
+           pl-8 sm:pl-10 lg:pl-12 h-[2in]  
+           flex items-start pt-6 md:pt-8
+           bg-gradient-to-b from-black/75 to-transparent 
+           text-white font-sans font-medium;
   }
 
   .site-nav {
