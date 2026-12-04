@@ -180,6 +180,10 @@
          md:ml-[35%] lg:ml-[33%] xl:ml-[20%] w-auto;
   }
 
+  .resume-entry {
+    @apply grid grid-cols-4 gap-6 mb-4 items-baseline;
+  }
+
   /* Grey nav links that go black+underline on hover/active */
   .projects-nav a {
     @apply text-gray-500
