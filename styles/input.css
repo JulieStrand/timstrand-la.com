@@ -1,0 +1,356 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* for Tailwind v4 - didn't work
+@import "tailwindcss/index.css";
+@config "../tailwind.config.js"; */
+
+/* new layer for fixing mobile slide show */
+@layer base {
+  /* Add this rule to ensure the core document is full-height */
+  html,
+  body {
+    @apply min-h-screen;
+  }
+}
+
+@layer components {
+  .site-hero {
+    @apply relative w-full lg:min-h-screen lg:overflow-hidden;
+  }
+  .desktop-hero {
+    @apply hidden xl:block relative min-h-screen text-white; /* creates a positioning context */
+  }
+  .about-hero {
+    @apply relative w-full h-auto overflow-hidden my-10;
+  }
+
+  .desktop-hero .slideshow {
+    @apply absolute inset-0 z-0; /* fills the viewport behind the header */
+  }
+
+  .site-header {
+    @apply fixed inset-x-0 top-0 z-20
+           /* responsive gutters */
+           pl-8 sm:pl-10 lg:pl-12
+           /* heights: short on mobile, a little taller on md, full on lg+ */
+           h-16 md:h-20 lg:h-[2in]  
+           /* mobile: logo left, hamburger right */
+           flex items-center justify-between
+           /* desktop: push header content down a bit */
+           md:items-start md:pt-8
+           /* default mobile: white bg, black text */
+           bg-white lg:bg-transparent text-black
+           /* desktop override: gradient bg, white text */
+           lg:bg-gradient-to-b lg:from-black/75 lg:to-transparent lg:text-white
+           font-sans font-medium;
+  }
+
+  .site-nav {
+    @apply hidden md:flex mr-6 space-x-5
+           font-medium text-sm lg:text-[14pt];
+  }
+
+  /* Mobile hamburger: visible until md */
+  .site-menu-btn {
+    @apply md:hidden p-2 mr-4 z-10
+         focus:outline-none focus:ring-2 focus:ring-inset focus:ring-current;
+  }
+
+  /* Push first content below fixed header on mobile only */
+  .pt-header {
+    @apply pt-16 sm:pt-0;
+  }
+
+  /* Slightly taller black gaps between items on mobile */
+  .space-y-gap {
+    @apply space-y-6 sm:space-y-0; /* adjust to space-y-8 if you want more */
+  }
+
+  /* Full-bleed images */
+  .stack-image {
+    @apply block w-full h-auto object-cover;
+  }
+
+  /* Accessible tap target for the hamburger (mobile only style) */
+  .hamburger {
+    @apply p-2 -m-2 rounded-md focus:outline-none focus:ring-2 focus:ring-white/50;
+  }
+
+  .credit {
+    @apply absolute z-10
+           fade-credit text-white font-sans text-[10pt];
+  }
+  .bottom-fade {
+    @apply absolute
+           /* a moderate fade on phones */
+           h-20
+           /* a bit taller on tablets and up */
+           sm:h-32
+           /* keep it if you want an even taller fade on desktop */
+           /* md:h-40 */
+           bg-gradient-to-t from-black/50 to-transparent
+           pointer-events-none;
+  }
+  .site-footer {
+    @apply relative w-full z-30 font-condensed font-light
+          /* mobile typography (slightly smaller) then bump up on sm/md */
+           text-xs sm:text-sm md:text-[10pt]
+           /* gutters: narrow on phones, then wider as viewport grows */
+           px-4 sm:px-6 lg:px-8
+           /* vertical padding: a little on mobile, more on desktop */
+           py-4 sm:py-6
+           text-center;
+  }
+  .address p {
+    margin: 0; /* removes top & bottom space */
+    line-height: 1.2; /* optional: tighten spacing */
+  }
+
+  /* MOBILE-ONLY  */
+  /* Scrollable viewport for the stack */
+  #mobile-stack {
+    /* This positions the container below the 4rem (h-16) header */
+    @apply pt-16 md:pt-20;
+  }
+
+  .mobile-nav {
+    @apply absolute pl-4 inset-x-0 top-full bg-white text-gray-500 font-light;
+  }
+
+  /* add gradients to top and bottom of mobile home page stack */
+  .fade-top {
+    @apply absolute inset-x-0 top-0 h-20 bg-gradient-to-b from-black/50 to-transparent;
+  }
+  .fade-bottom {
+    @apply absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-black/50 to-transparent;
+  }
+
+  .pages-header {
+    @apply relative md:fixed z-20 md:inset-y-0 md:left-0
+       flex flex-wrap md:flex-nowrap items-center justify-between
+       md:flex-col md:items-start md:justify-start
+       pl-8 sm:pl-10 lg:pl-12
+       h-20 w-full
+       md:h-screen md:w-1/3 pt-4 md:pt-8
+       bg-white
+       font-sans font-medium;
+  }
+
+  .projects-header {
+    @apply relative md:fixed z-20 md:inset-y-0 md:left-0
+       flex flex-wrap md:flex-nowrap items-center justify-between
+       md:flex-col md:items-start md:justify-start
+       pl-8 sm:pl-10 lg:pl-12 pb-2 md:pb-0
+       h-auto w-full
+       md:h-screen md:w-[40%] lg:w-1/3 pt-4 md:pt-8
+       bg-white
+       font-sans font-medium;
+  }
+
+  /* PROJECTS page classes */
+  /* White header variant for Projects page */
+
+  /* the nav container:
+     – stacked vertical on phones
+     – horizontal row on ≥768px */
+  .nav-col {
+    @apply hidden
+           md:flex md:flex-col
+           self-start w-full leading-tight
+           mt-4 space-y-1
+           font-light text-gray-500 lg:text-[16pt];
+  }
+  .meta-col {
+    @apply md:col-start-2 md:col-span-1
+         md:text-right text-sm font-condensed font-light 
+         pr-8 md:pr-4 pb-2 md:pb-0;
+  }
+  .main-column {
+    @apply pt-2 md:pt-20 pb-6 md:pb-12 pl-8 md:pl-2 pr-8 md:pr-12
+         md:ml-[40%] lg:ml-[33.333%] w-auto;
+  }
+  .resume-column {
+    @apply pt-2 md:pt-20 pb-6 sm:pb-12 pl-8 md:pl-0 pr-8 md:pr-12
+         font-condensed font-light text-sm md:text-[12pt]
+         md:ml-[35%] lg:ml-[33%] xl:ml-[20%] w-auto;
+  }
+
+  /* Grey nav links that go black+underline on hover/active */
+  .projects-nav a {
+    @apply text-gray-500
+           hover:text-black hover:underline;
+  }
+  /* the logo text */
+  .projects-logo {
+    @apply text-xl        /* mobile */
+           sm:text-[36pt] /* ≥640px */
+           font-semibold text-gray-500;
+  }
+  .projects-titles {
+    @apply block w-[75%] text-center 
+           font-light text-[16pt] md:text-lg lg:text-[16pt] 
+           leading-tight md:leading-[1.20] lg:leading-tight
+           opacity-0 group-hover:opacity-100
+           transition duration-300;
+  }
+  .group.touched .project-overlay {
+    @apply bg-opacity-75;
+  }
+  .group.touched .projects-titles {
+    @apply opacity-100;
+  }
+
+  .project-link {
+    @apply absolute z-10
+           fade-link text-white font-sans font-bold hover:underline
+           text-sm
+           md:text-lg
+           xl:text-[24px];
+  }
+
+  /* PROJECT PAGES classes */
+  .project-container {
+    @apply pt-20 sm:pt-[1.2in] pb-6 sm:pb-[0.375in] px-6 sm:px-[0.375in] w-full md:pl-[33.3333%];
+  }
+  .project-hero {
+    @apply relative w-full h-auto overflow-hidden mb-[0.275in];
+  }
+  .project-header {
+    @apply flex flex-col sm:flex-row sm:items-baseline sm:space-x-4;
+  }
+  .project-title {
+    @apply font-condensed font-medium text-[17pt] leading-none;
+  }
+  .project-subtitle {
+    @apply font-condensed font-light text-[11pt] mb-1;
+  }
+  .project-divider {
+    @apply border-t border-black w-full mb-5;
+    border-top-width: 1px;
+  }
+  .project-text {
+    @apply font-condensed font-light text-[12pt] leading-snug;
+  }
+  .project-text p {
+    @apply font-condensed font-light text-[12pt] leading-snug;
+  }
+  .project-image {
+    @apply block w-full object-cover;
+  }
+
+  .project-meta {
+    @apply mt-4 sm:mt-5
+           grid
+           grid-cols-1        /* Default for mobile: A single vertical column */
+           gap-8 
+           lg:gap-y-6 /* vertical gutter */
+           lg:gap-x-[1.3rem] /* horizontal gutter between table & paragraphs */
+           lg:grid-cols-[minmax(25ch,max-content)_1fr_5fr]; /* three explicit track */
+  }
+
+  .project-meta th {
+    @apply font-normal;
+  }
+  .project-meta table {
+    @apply border-collapse;
+  }
+  .project-meta tr + tr th {
+    padding-top: 0.5rem; /* adjust to taste—0.5rem ≈ the paragraph gap you want */
+  }
+  .project-meta tr + tr td {
+    padding-top: 0.5rem; /* adjust to taste—0.5rem ≈ the paragraph gap you want */
+  }
+
+  .project-images {
+    @apply grid
+           grid-cols-1        /* 1 col on mobile */
+           gap-[0.375in]      /* 3/8″ gap between images */
+           mt-[0.375in]; /*3/8″ gap above this section */
+  }
+
+  .project-images img {
+    @apply block w-full h-auto; /* preserve original aspect */
+  }
+
+  .figcaption {
+    @apply mt-4 text-sm md:text-[12pt] leading-snug text-gray-700 max-w-[78ch] ml-4 sm:ml-12 mr-4 sm:mr-0;
+  }
+}
+
+@layer utilities {
+  .fade-image {
+    @apply absolute w-full h-full object-cover;
+    opacity: 0;
+    transform-origin: center center;
+    object-position: center 50%;
+  }
+
+  .fade-image.hide {
+    opacity: 0 !important;
+    animation: none !important;
+  }
+
+  /* --- Desktop Pan Animations --- */
+
+  .fade-image.pan-lr {
+    animation:
+      pan-lr 13s linear both,
+      fade-in-out 10s ease-in-out both;
+  }
+  .fade-image.pan-rl {
+    animation:
+      pan-rl 13s linear both,
+      fade-in-out 10s ease-in-out both;
+  }
+
+  .fade-image.pan-dr {
+    animation:
+      pan-dr 13s linear both,
+      fade-in-out 10s ease-in-out both;
+  }
+  .fade-image.pan-dl {
+    animation:
+      pan-dl 13s linear both,
+      fade-in-out 10s ease-in-out both;
+  }
+  .fade-image.pan-ur {
+    animation:
+      pan-ur 13s linear both,
+      fade-in-out 10s ease-in-out both;
+  }
+  .fade-image.pan-ul {
+    animation:
+      pan-ul 13s linear both,
+      fade-in-out 10s ease-in-out both;
+  }
+
+  .fade-link {
+    opacity: 0;
+    pointer-events: none;
+  }
+  .fade-link.show {
+    pointer-events: auto;
+    animation: fade-in-out 10s ease-in-out both;
+  }
+  .fade-link.hide {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+  .fade-credit {
+    opacity: 0;
+    pointer-events: none;
+  }
+  .fade-credit.show {
+    pointer-events: auto;
+    animation: fade-in-out 10s ease-in-out both;
+  }
+  .fade-credit.hide {
+    animation: none !important;
+    opacity: 0 !important;
+  }
+}

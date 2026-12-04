@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta property="og:title" content="DRIFT Landscape Architecture, LLC" />
+    <meta
+      property="og:description"
+      content="Designing resilient, meaningful landscapes for communities, institutions, and private clients in Portland and beyond."
+    />
+    <meta property="og:url" content="https://www.drift-la.com" />
+    <meta
+      property="og:image"
+      content="https://www.timstrand-la.com/images/retina/hero1_karl-miller-center.jpeg"
+    />
+    <meta property="og:type" content="website" />
+    <title>
+      Tim Strand, Landscape Architect | Portland, OR | Portland Landscape
+      Architect
+    </title>
+    <link rel="stylesheet" href="dist/output.css" />
+  </head>
+
+  <body class="text-white">
+    <header class="site-header">
+      <h1>
+        <a href="projects.html">
+          <span class="text-2xl font-medium tracking-wide">Tim Strand</span>
+          <span class="text-sm ml-1 tracking-wider uppercase"
+            >PLA, ASLA >></span
+          >
+        </a>
+      </h1>
+    </header>
+
+    <main class="site-hero">
+      <section class="relative w-full h-screen overflow-hidden">
+        <!-- Responsive Background Image Layer -->
+        <picture>
+          <!-- 1. Desktop & Retina WebP (Screens 768px and wider) -->
+          <source
+            media="(min-width: 768px)"
+            type="image/webp"
+            srcset="
+              images/desktop/hero1_karl-miller-center.webp 1x,
+              images/retina/hero1_karl-miller-center.webp  2x
+            "
+          />
+
+          <!-- 2. Desktop & Retina JPEG (Screens 768px and wider) -->
+          <source
+            media="(min-width: 768px)"
+            type="image/jpeg"
+            srcset="
+              images/desktop/hero1_karl-miller-center.jpeg 1x,
+              images/retina/hero1_karl-miller-center.jpeg  2x
+            "
+          />
+
+          <!-- 3. Mobile WebP (Screens under 768px) -->
+          <source
+            type="image/webp"
+            srcset="images/mobile/hero1_karl-miller-center.webp"
+          />
+
+          <!-- 4. Default Fallback & Base Image (Mobile JPEG) -->
+          <img
+            src="images/mobile/hero1_karl-miller-center.jpeg"
+            alt="Karl Miller Center"
+            class="absolute inset-0 w-full h-full object-cover z-0"
+          />
+        </picture>
+      </section>
+    </main>
+  </body>
+</html>

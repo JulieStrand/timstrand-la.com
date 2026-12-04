@@ -1,0 +1,925 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta property="og:url" content="https://www.drift-la.com/projects.html" />
+    <meta
+      property="og:image"
+      content="https://www.drift-la.com/images/retina/hero1_karl-miller-center.jpeg"
+    />
+
+    <title>Projects - Tim Strand, Landscape Architect</title>
+    <link rel="stylesheet" href="dist/output.css?v=2025-09-04-1" />
+  </head>
+  <body class="bg-white text-black">
+    <!-- Projects Page Header -->
+    <header class="projects-header">
+      <h1>
+        <a href="/" class="text-black font-medium z-10">
+          <span class="text-2xl tracking-wide">Tim Strand</span>
+          <span class="text-sm ml-1 tracking-wider uppercase">PLA, ASLA</span>
+        </a>
+      </h1>
+
+      <!-- hamburger button -->
+      <button
+        type="button"
+        id="mobile-menu-btn"
+        aria-controls="mobile-menu"
+        aria-expanded="false"
+        aria-label="Open main menu"
+        class="md:hidden p-2 mr-4 ml-auto focus:outline-none focus:ring-2 focus:ring-inset focus:ring-white text-black"
+      >
+        <svg
+          class="w-6 h-6"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M4 6h16M4 12h16M4 18h16"
+          />
+        </svg>
+      </button>
+
+      <!-- mobile nav -->
+      <nav
+        id="mobile-menu"
+        aria-labelledby="mobile-menu-btn"
+        class="mobile-nav !top-16 z-30 md:hidden hidden"
+      >
+        <div class="space-y-4 p-4">
+          <a href="projects.html" class="block hover:underline !text-black"
+            >Projects</a
+          >
+          <a href="resume.html" class="block hover:underline">Resume</a>
+          <a href="experience.html" class="block hover:underline">Experience</a>
+          <a href="about.html" class="block hover:underline">About</a>
+        </div>
+      </nav>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 md:h-full w-full relative">
+        <!-- Column 1: Title, Hamburger Toggle, and Desktop Nav -->
+        <div
+          class="flex items-center justify-between h-full md:col-span-1 md:h-auto md:flex-col md:items-start md:justify-start font-medium w-full"
+        >
+          <!-- Desktop nav -->
+          <nav class="nav-col">
+            <a href="projects.html" class="hover:underline !text-black"
+              >Projects</a
+            >
+            <a href="resume.html" class="hover:underline hover:text-black"
+              >Resume</a
+            >
+            <a href="experience.html" class="hover:underline hover:text-black"
+              >Experience</a
+            >
+            <a href="about.html" class="hover:underline hover:text-black"
+              >About</a
+            >
+          </nav>
+        </div>
+
+        <!-- Column 2: Caption Text (Right-aligned to match mockup) -->
+        <div class="project-text meta-col">
+          <p class="mt-5 mb-4">
+            The projects featured here represent a cross-section of my
+            professional experience during my tenure at Mayer/Reed and
+            GreenWorks.
+          </p>
+          <p>
+            Together, they reflect a diverse body of work spanning parks,
+            institutional, civic, healthcare, transportation, and urban design
+            projects, completed in collaboration with talented clients,
+            colleagues, and multidisciplinary teams.
+          </p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main grid of thumbnails -->
+    <main class="main-column mt-2 z-10">
+      <!-- 3-Column Grid inside the remaining 60% of the screen -->
+      <div
+        class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4 md:gap-4"
+      >
+        <!-- Project 1 -->
+        <a
+          href="01-PSU-karl-miller-center.html"
+          class="block relative aspect-video overflow-hidden group"
+        >
+          <picture>
+            <!-- 1) WebP sources -->
+            <source
+              type="image/webp"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/KarlMillerCenter3.webp 1920w,
+                images/retina/KarlMillerCenter3.webp  3840w
+              "
+            />
+            <source
+              type="image/webp"
+              media="(max-width:767px)"
+              srcset="images/mobile/KarlMillerCenter3.webp 640w"
+            />
+
+            <!-- 2) JPEG fallbacks -->
+            <source
+              type="image/jpeg"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/KarlMillerCenter3.jpeg 1920w,
+                images/retina/KarlMillerCenter3.jpeg  3840w
+              "
+            />
+            <source
+              type="image/jpeg"
+              media="(max-width:767px)"
+              srcset="images/mobile/KarlMillerCenter3.jpeg 640w"
+            />
+
+            <!-- 3) Ultimate fallback -->
+            <img
+              src="images/mobile/KarlMillerCenter3.jpeg"
+              alt="Thumbnail of PSU Karl Miller Center"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </picture>
+
+          <!-- overlay + title -->
+          <div
+            class="project-overlay absolute inset-0 bg-white bg-opacity-0 group-hover:bg-opacity-75 flex items-center justify-center transition duration-300"
+          >
+            <span class="projects-titles"> KARL MILLER CENTER </span>
+          </div>
+        </a>
+
+        <!-- Project 2 -->
+        <a
+          href="02-mill-park-portland-or.html"
+          class="block relative aspect-video overflow-hidden group"
+        >
+          <picture>
+            <!-- 1) WebP sources -->
+            <source
+              type="image/webp"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/MillPark1.webp 1920w,
+                images/retina/MillPark1.webp  3840w
+              "
+            />
+            <source
+              type="image/webp"
+              media="(max-width:767px)"
+              srcset="images/mobile/MillPark1.webp 640w"
+            />
+
+            <!-- 2) JPEG fallbacks -->
+            <source
+              type="image/jpeg"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/MillPark1.jpeg 1920w,
+                images/retina/MillPark1.jpeg  3840w
+              "
+            />
+            <source
+              type="image/jpeg"
+              media="(max-width:767px)"
+              srcset="images/mobile/MillPark1.jpeg 640w"
+            />
+
+            <!-- 3) Ultimate fallback -->
+            <img
+              src="images/mobile/MillPark1.jpeg"
+              alt="Thumbnail of Mill Park Playground"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </picture>
+
+          <!-- overlay + title -->
+          <div
+            class="project-overlay absolute inset-0 bg-white bg-opacity-0 group-hover:bg-opacity-75 flex items-center justify-center transition duration-300"
+          >
+            <span class="projects-titles"> MILL PARK </span>
+          </div>
+        </a>
+
+        <!-- Project 3 -->
+        <a
+          href="03-SE-150th-division-park.html"
+          class="block relative aspect-video overflow-hidden group"
+        >
+          <picture>
+            <!-- 1) WebP sources -->
+            <source
+              type="image/webp"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/SE150thDivision2.webp 1920w,
+                images/retina/SE150thDivision2.webp  3840w
+              "
+            />
+            <source
+              type="image/webp"
+              media="(max-width:767px)"
+              srcset="images/mobile/SE150thDivision2.webp 640w"
+            />
+
+            <!-- 2) JPEG fallbacks -->
+            <source
+              type="image/jpeg"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/SE150thDivision2.jpeg 1920w,
+                images/retina/SE150thDivision2.jpeg  3840w
+              "
+            />
+            <source
+              type="image/jpeg"
+              media="(max-width:767px)"
+              srcset="images/mobile/SE150thDivision2.jpeg 640w"
+            />
+
+            <!-- 3) Ultimate fallback -->
+            <img
+              src="images/mobile/SE150thDivision2.jpeg"
+              alt="Thumbnail of the site plan for a park at SE 150th and Division"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </picture>
+
+          <!-- overlay + title -->
+          <div
+            class="project-overlay absolute inset-0 bg-white bg-opacity-0 group-hover:bg-opacity-75 flex items-center justify-center transition duration-300"
+          >
+            <span class="projects-titles">
+              SE 150TH / DIVISION PARK MASTER PLAN
+            </span>
+          </div>
+        </a>
+
+        <!-- Project 4 -->
+        <a
+          href="04-willamette-falls-riverwalk.html"
+          class="block relative aspect-video overflow-hidden group"
+        >
+          <picture>
+            <!-- 1) WebP sources -->
+            <source
+              type="image/webp"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/WillametteFallsRiverwalk1.webp 1920w,
+                images/retina/WillametteFallsRiverwalk1.webp  3840w
+              "
+            />
+            <source
+              type="image/webp"
+              media="(max-width:767px)"
+              srcset="images/mobile/WillametteFallsRiverwalk1.webp 640w"
+            />
+
+            <!-- 2) JPEG fallbacks -->
+            <source
+              type="image/jpeg"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/WillametteFallsRiverwalk1.jpeg 1920w,
+                images/retina/WillametteFallsRiverwalk1.jpeg  3840w
+              "
+            />
+            <source
+              type="image/jpeg"
+              media="(max-width:767px)"
+              srcset="images/mobile/WillametteFallsRiverwalk1.jpeg 640w"
+            />
+
+            <!-- 3) Ultimate fallback -->
+            <img
+              src="images/mobile/WillametteFallsRiverwalk1.jpeg"
+              alt="Thumbnail of Willamette Falls riverwalk cross section diagram"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </picture>
+
+          <!-- overlay + title -->
+          <div
+            class="project-overlay absolute inset-0 bg-white bg-opacity-0 group-hover:bg-opacity-75 flex items-center justify-center transition duration-300"
+          >
+            <span class="projects-titles"> WILLAMETTE FALLS RIVERWALK </span>
+          </div>
+        </a>
+
+        <!-- Project 5 -->
+        <a
+          href="05-kinetic-delight-portland-winter-light-festival.html"
+          class="block relative aspect-video overflow-hidden group"
+        >
+          <picture>
+            <!-- 1) WebP sources -->
+            <source
+              type="image/webp"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/KineticDelight1.webp 1920w,
+                images/retina/KineticDelight1.webp  3840w
+              "
+            />
+            <source
+              type="image/webp"
+              media="(max-width:767px)"
+              srcset="images/mobile/KineticDelight1.webp 640w"
+            />
+
+            <!-- 2) JPEG fallbacks -->
+            <source
+              type="image/jpeg"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/KineticDelight1.jpeg 1920w,
+                images/retina/KineticDelight1.jpeg  3840w
+              "
+            />
+            <source
+              type="image/jpeg"
+              media="(max-width:767px)"
+              srcset="images/mobile/KineticDelight1.jpeg 640w"
+            />
+
+            <!-- 3) Ultimate fallback -->
+            <img
+              src="images/mobile/KineticDelight1.jpeg"
+              alt="Thumbnail of an interactive LED light feature at the Portland Winter Light Festival"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </picture>
+
+          <!-- overlay + title -->
+          <div
+            class="project-overlay absolute inset-0 bg-white bg-opacity-0 group-hover:bg-opacity-75 flex items-center justify-center transition duration-300"
+          >
+            <span class="projects-titles">KINETIC DELIGHT</span>
+          </div>
+        </a>
+
+        <!-- Project 6 -->
+        <a
+          href="06-portland-city-hall-green-roof.html"
+          class="block relative aspect-video overflow-hidden group"
+        >
+          <picture>
+            <!-- 1) WebP sources -->
+            <source
+              type="image/webp"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/PortlandCityHall1.webp 1920w,
+                images/retina/PortlandCityHall1.webp  3840w
+              "
+            />
+            <source
+              type="image/webp"
+              media="(max-width:767px)"
+              srcset="images/mobile/PortlandCityHall1.webp 640w"
+            />
+
+            <!-- 2) JPEG fallbacks -->
+            <source
+              type="image/jpeg"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/PortlandCityHall1.jpeg 1920w,
+                images/retina/PortlandCityHall1.jpeg  3840w
+              "
+            />
+            <source
+              type="image/jpeg"
+              media="(max-width:767px)"
+              srcset="images/mobile/PortlandCityHall1.jpeg 640w"
+            />
+
+            <!-- 3) Ultimate fallback -->
+            <img
+              src="images/mobile/PortlandCityHall1.jpeg"
+              alt="Thumbnail of an aerial view of the green roof on top of Portland City Hall"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </picture>
+
+          <!-- overlay + title -->
+          <div
+            class="project-overlay absolute inset-0 bg-white bg-opacity-0 group-hover:bg-opacity-75 flex items-center justify-center transition duration-300"
+          >
+            <span class="projects-titles">PORTLAND CITY HALL GREEN ROOF</span>
+          </div>
+        </a>
+
+        <!-- Project 6 -->
+
+        <!-- Project 7 -->
+        <a
+          href="07-PDX-landscape-master-plan.html"
+          class="block relative aspect-video overflow-hidden group"
+        >
+          <picture>
+            <!-- 1) WebP sources -->
+            <source
+              type="image/webp"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/PDX-LMP6.webp 1920w,
+                images/retina/PDX-LMP6.webp  3840w
+              "
+            />
+            <source
+              type="image/webp"
+              media="(max-width:767px)"
+              srcset="images/mobile/PDX-LMP6.webp 640w"
+            />
+
+            <!-- 2) JPEG fallbacks -->
+            <source
+              type="image/jpeg"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/PDX-LMP6.jpeg 1920w,
+                images/retina/PDX-LMP6.jpeg  3840w
+              "
+            />
+            <source
+              type="image/jpeg"
+              media="(max-width:767px)"
+              srcset="images/mobile/PDX-LMP6.jpeg 640w"
+            />
+
+            <!-- 3) Ultimate fallback -->
+            <img
+              src="images/mobile/PDX-LMP6.jpeg"
+              alt="Thumbnail of the PDX airport landscape master plan aerial view."
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </picture>
+
+          <!-- overlay + title -->
+          <div
+            class="project-overlay absolute inset-0 bg-white bg-opacity-0 group-hover:bg-opacity-75 flex items-center justify-center transition duration-300"
+          >
+            <span class="projects-titles"> PDX LANDSCAPE MASTER PLAN </span>
+          </div>
+        </a>
+
+        <!-- Project 8 -->
+        <a
+          href="08-OHSU-multi-modal-hub.html"
+          class="block relative aspect-video overflow-hidden group"
+        >
+          <picture>
+            <!-- 1) WebP sources -->
+            <source
+              type="image/webp"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/OHSU-MMH1.webp 1920w,
+                images/retina/OHSU-MMH1.webp  3840w
+              "
+            />
+            <source
+              type="image/webp"
+              media="(max-width:767px)"
+              srcset="images/mobile/OHSU-MMH1.webp 640w"
+            />
+
+            <!-- 2) JPEG fallbacks -->
+            <source
+              type="image/jpeg"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/OHSU-MMH1.jpeg 1920w,
+                images/retina/OHSU-MMH1.jpeg  3840w
+              "
+            />
+            <source
+              type="image/jpeg"
+              media="(max-width:767px)"
+              srcset="images/mobile/OHSU-MMH1.jpeg 640w"
+            />
+
+            <!-- 3) Ultimate fallback -->
+            <img
+              src="images/mobile/OHSU-MMH1.jpeg"
+              alt="Thumbnail of an aerial view of the OHSU multi-modal hub"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </picture>
+
+          <!-- overlay + title -->
+          <div
+            class="project-overlay absolute inset-0 bg-white bg-opacity-0 group-hover:bg-opacity-75 flex items-center justify-center transition duration-300"
+          >
+            <span class="projects-titles"> OHSU MULTI-MODAL HUB </span>
+          </div>
+        </a>
+
+        <!-- Project 9 -->
+        <a
+          href="09-OHSU-vista-pavilion.html  "
+          class="block relative aspect-video overflow-hidden group"
+        >
+          <picture>
+            <!-- 1) WebP sources -->
+            <source
+              type="image/webp"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/OHSUVistaPavilion1.webp 1920w,
+                images/retina/OHSUVistaPavilion1.webp  3840w
+              "
+            />
+            <source
+              type="image/webp"
+              media="(max-width:767px)"
+              srcset="images/mobile/OHSUVistaPavilion1.webp 640w"
+            />
+
+            <!-- 2) JPEG fallbacks -->
+            <source
+              type="image/jpeg"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/OHSUVistaPavilion1.jpeg 1920w,
+                images/retina/OHSUVistaPavilion1.jpeg  3840w
+              "
+            />
+            <source
+              type="image/jpeg"
+              media="(max-width:767px)"
+              srcset="images/mobile/OHSUVistaPavilion1.jpeg 640w"
+            />
+
+            <!-- 3) Ultimate fallback -->
+            <img
+              src="images/mobile/OHSUVistaPavilion1.jpeg"
+              alt="Thumbnail of an aerial view of the OHSU Visa Pavilion"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </picture>
+
+          <!-- overlay + title -->
+          <div
+            class="project-overlay absolute inset-0 bg-white bg-opacity-0 group-hover:bg-opacity-75 flex items-center justify-center transition duration-300"
+          >
+            <span class="projects-titles"> OHSU VISTA PAVILION </span>
+          </div>
+        </a>
+
+        <!-- Project 10 -->
+        <a
+          href="10-legacy-oregon-burn-center-garden.html"
+          class="block relative aspect-video overflow-hidden group"
+        >
+          <picture>
+            <!-- 1) WebP sources -->
+            <source
+              type="image/webp"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/LegacyEmanuel4.webp 1920w,
+                images/retina/LegacyEmanuel4.webp  3840w
+              "
+            />
+            <source
+              type="image/webp"
+              media="(max-width:767px)"
+              srcset="images/mobile/LegacyEmanuel4.webp 640w"
+            />
+
+            <!-- 2) JPEG fallbacks -->
+            <source
+              type="image/jpeg"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/LegacyEmanuel4.jpeg 1920w,
+                images/retina/LegacyEmanuel4.jpeg  3840w
+              "
+            />
+            <source
+              type="image/jpeg"
+              media="(max-width:767px)"
+              srcset="images/mobile/LegacyEmanuel4.jpeg 640w"
+            />
+
+            <!-- 3) Ultimate fallback -->
+            <img
+              src="images/mobile/LegacyEmanuel4.jpeg"
+              alt="Thumbnail of a garden outside of the burn unit at Legacy Emanuel"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </picture>
+
+          <!-- overlay + title -->
+          <div
+            class="project-overlay absolute inset-0 bg-white bg-opacity-0 group-hover:bg-opacity-75 flex items-center justify-center transition duration-300"
+          >
+            <span class="projects-titles">
+              LEGACY OREGON BURN CENTER GARDEN
+            </span>
+          </div>
+        </a>
+
+        <!-- Project 11 -->
+        <a
+          href="11-PDX-parking-addition-rental-car-facility.html"
+          class="block relative aspect-video overflow-hidden group"
+        >
+          <picture>
+            <!-- 1) WebP sources -->
+            <source
+              type="image/webp"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/PDX-PACR2.webp 1920w,
+                images/retina/PDX-PACR2.webp  3840w
+              "
+            />
+            <source
+              type="image/webp"
+              media="(max-width:767px)"
+              srcset="images/mobile/PDX-PACR2.webp 640w"
+            />
+
+            <!-- 2) JPEG fallbacks -->
+            <source
+              type="image/jpeg"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/PDX-PACR2.jpeg 1920w,
+                images/retina/PDX-PACR2.jpeg  3840w
+              "
+            />
+            <source
+              type="image/jpeg"
+              media="(max-width:767px)"
+              srcset="images/mobile/PDX-PACR2.jpeg 640w"
+            />
+
+            <!-- 3) Ultimate fallback -->
+            <img
+              src="images/mobile/PDX-PACR2.jpeg"
+              alt="Thumbnail of the landscape outside of the PDX parking and rental car facility"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </picture>
+
+          <!-- overlay + title -->
+          <div
+            class="project-overlay absolute inset-0 bg-white bg-opacity-0 group-hover:bg-opacity-75 flex items-center justify-center transition duration-300"
+          >
+            <span class="projects-titles"> PDX PACR </span>
+          </div>
+        </a>
+
+        <!-- Project 12 -->
+        <a
+          href="12-trimet-orange-line-lightrail.html"
+          class="block relative aspect-video overflow-hidden group"
+        >
+          <picture>
+            <!-- 1) WebP sources -->
+            <source
+              type="image/webp"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/TrimetOrangeLine3.webp 1920w,
+                images/retina/TrimetOrangeLine3.webp  3840w
+              "
+            />
+            <source
+              type="image/webp"
+              media="(max-width:767px)"
+              srcset="images/mobile/TrimetOrangeLine3.webp 640w"
+            />
+
+            <!-- 2) JPEG fallbacks -->
+            <source
+              type="image/jpeg"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/TrimetOrangeLine3.jpeg 1920w,
+                images/retina/TrimetOrangeLine3.jpeg  3840w
+              "
+            />
+            <source
+              type="image/jpeg"
+              media="(max-width:767px)"
+              srcset="images/mobile/TrimetOrangeLine3.jpeg 640w"
+            />
+
+            <!-- 3) Ultimate fallback -->
+            <img
+              src="images/mobile/TrimetOrangeLine3.jpeg"
+              alt="Thumbnail of the landscape design near the Trimet Orange Line"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </picture>
+
+          <!-- overlay + title -->
+          <div
+            class="project-overlay absolute inset-0 bg-white bg-opacity-0 group-hover:bg-opacity-75 flex items-center justify-center transition duration-300"
+          >
+            <span class="projects-titles tracking-tight md:tracking-normal">
+              PORTLAND-MILWAUKEE LIGHTRAIL (ORANGE LINE)
+            </span>
+          </div>
+        </a>
+
+        <!-- Project 13 -->
+        <a
+          href="13-cascade-ave-streetscape-sisters.html"
+          class="block relative aspect-video overflow-hidden group"
+        >
+          <picture>
+            <!-- 1) WebP sources -->
+            <source
+              type="image/webp"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/CascadeAvenue4.webp 1920w,
+                images/retina/CascadeAvenue4.webp  3840w
+              "
+            />
+            <source
+              type="image/webp"
+              media="(max-width:767px)"
+              srcset="images/mobile/CascadeAvenue4.webp 640w"
+            />
+
+            <!-- 2) JPEG fallbacks -->
+            <source
+              type="image/jpeg"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/CascadeAvenue4.jpeg 1920w,
+                images/retina/CascadeAvenue4.jpeg  3840w
+              "
+            />
+            <source
+              type="image/jpeg"
+              media="(max-width:767px)"
+              srcset="images/mobile/CascadeAvenue4.jpeg 640w"
+            />
+
+            <!-- 3) Ultimate fallback -->
+            <img
+              src="images/mobile/CascadeAvenue4.jpeg"
+              alt="Thumbnail of a streetscape of Cascade Ave in Sisters, OR"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </picture>
+
+          <!-- overlay + title -->
+          <div
+            class="project-overlay absolute inset-0 bg-white bg-opacity-0 group-hover:bg-opacity-75 flex items-center justify-center transition duration-300"
+          >
+            <span class="projects-titles"> CASCADE AVE STREETSCAPE </span>
+          </div>
+        </a>
+
+        <!-- Project 14 -->
+        <a
+          href="14-PCC-childhood-development-center.html"
+          class="block relative aspect-video overflow-hidden group"
+        >
+          <picture>
+            <!-- 1) WebP sources -->
+            <source
+              type="image/webp"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/PCC-CDC1.webp 1920w,
+                images/retina/PCC-CDC1.webp  3840w
+              "
+            />
+            <source
+              type="image/webp"
+              media="(max-width:767px)"
+              srcset="images/mobile/PCC-CDC1.webp 640w"
+            />
+
+            <!-- 2) JPEG fallbacks -->
+            <source
+              type="image/jpeg"
+              media="(min-width:768px)"
+              srcset="
+                images/desktop/PCC-CDC1.jpeg 1920w,
+                images/retina/PCC-CDC1.jpeg  3840w
+              "
+            />
+            <source
+              type="image/jpeg"
+              media="(max-width:767px)"
+              srcset="images/mobile/PCC-CDC1.jpeg 640w"
+            />
+
+            <!-- 3) Ultimate fallback -->
+            <img
+              src="images/mobile/PCC-CDC1.jpeg"
+              alt="Thumbnail of the aerial view of the PCC Childhood Development Center"
+              class="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+            />
+          </picture>
+
+          <!-- overlay + title -->
+          <div
+            class="project-overlay absolute inset-0 bg-white bg-opacity-0 group-hover:bg-opacity-75 flex items-center justify-center transition duration-300"
+          >
+            <span class="projects-titles">
+              PCC CHILDHOOD DEVELOPMENT CENTER
+            </span>
+          </div>
+        </a>
+      </div>
+    </main>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        // --- MOBILE MENU TOGGLE ---
+        const mobileBtn = document.getElementById("mobile-menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+
+        mobileBtn.addEventListener("click", () => {
+          const isOpen = mobileMenu.classList.toggle("hidden");
+          mobileBtn.setAttribute("aria-expanded", String(!isOpen));
+        });
+
+        // --- TOUCH-HOVER EFFECT FOR MOBILE ONLY ---
+        // This checks if the device is touch-capable.
+        const isTouchDevice =
+          "ontouchstart" in window || navigator.maxTouchPoints > 0;
+
+        // Only run the rest of the code on touch devices.
+        if (isTouchDevice) {
+          const projectLinks = document.querySelectorAll(".grid a.group");
+
+          // Function to remove the 'touched' class from all project links.
+          const resetAllLinks = () => {
+            projectLinks.forEach((link) => {
+              link.classList.remove("touched");
+            });
+          };
+
+          projectLinks.forEach((link) => {
+            link.addEventListener("click", function (event) {
+              // Check if this specific link was already tapped.
+              const wasAlreadyTouched = this.classList.contains("touched");
+
+              // If it was already tapped, let the link work normally (navigate).
+              if (wasAlreadyTouched) {
+                return; // Exit the function, allowing the link to navigate.
+              }
+
+              // --- This is the FIRST TAP ---
+              // 1. Prevent the link from navigating.
+              event.preventDefault();
+
+              // 2. Reset any other links that might have been tapped.
+              resetAllLinks();
+
+              // 3. Add the 'touched' class to THIS link to show the overlay.
+              this.classList.add("touched");
+            });
+          });
+
+          // Add a listener to the page to reset links if you tap anywhere else.
+          document.addEventListener("click", function (event) {
+            // If the click was NOT on a project link, reset everything.
+            if (!event.target.closest(".grid a.group")) {
+              resetAllLinks();
+            }
+          });
+        }
+      });
+    </script>
+  </body>
+
+  <!-- <script>
+    // MOBILE MENU TOGGLE
+    const mobileBtn = document.getElementById("mobile-menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+
+    // ensure initial aria state
+    mobileBtn.setAttribute("aria-expanded", "false");
+    mobileBtn.addEventListener("click", () => {
+      // toggle visibility
+      const isOpen = !mobileMenu.classList.toggle("hidden");
+      // update aria-expanded for a11y
+      mobileBtn.setAttribute("aria-expanded", String(isOpen));
+    });
+  </script> -->
+</html>
