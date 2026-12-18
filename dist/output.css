@@ -1535,6 +1535,10 @@ html,
   margin-bottom: 0px;
 }
 
+.mb-12{
+  margin-bottom: 3rem;
+}
+
 .mb-14{
   margin-bottom: 3.5rem;
 }
@@ -1593,6 +1597,10 @@ html,
 
 .mt-5{
   margin-top: 1.25rem;
+}
+
+.mt-6{
+  margin-top: 1.5rem;
 }
 
 .mt-\[0\.375in\]{
@@ -1958,6 +1966,11 @@ html,
 
 .font-sans{
   font-family: Roboto, ui-sans-serif, system-ui;
+}
+
+.\!text-base{
+  font-size: 1rem !important;
+  line-height: 1.5rem !important;
 }
 
 .text-2xl{
